@@ -1,3 +1,5 @@
+
+
 ##  一、关于 Quartz
 ![Quartz logo](http://oeckzejn4.bkt.clouddn.com/20180623152976524823664.png)
 - Quartz 是一个完全由 Java 编写的开源作业调度框架，为在 Java 应用程序中进行作业调度提供了简单却强大的机制。
@@ -198,6 +200,8 @@ qrzt_simprop_triggers
 #### 先看图：
 ![效果图.png](http://oeckzejn4.bkt.clouddn.com/20180624152983342415181.png)
 ![新建任务.png](http://oeckzejn4.bkt.clouddn.com/20180624152983345244946.png)
+
+启动后访问 `http://localhost:8010/JobManager.html` 可查看界面。
 
 #### 源码地址
 - [我的github](https://github.com/chuanqiang/QuartzDemo)
